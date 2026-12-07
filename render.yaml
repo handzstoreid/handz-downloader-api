@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: handz-downloader-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
